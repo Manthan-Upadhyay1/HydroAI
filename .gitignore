@@ -1,0 +1,7 @@
+data/
+HydroAI_outputs
+artifact
+dist
+node_modules/
+.env
+.DS_Store
